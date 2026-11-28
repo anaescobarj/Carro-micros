@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+# salidas intermedias de los scripts de docs/
+
+docs/img/plano_placa_*.png
+docs/img/simulacion_niveles.png
+docs/informe_umng/*.txt
